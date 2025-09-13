@@ -1,0 +1,38 @@
+# Build artifacts
+*.o
+*.obj
+*.lib
+*.exp
+*.res
+*.dll
+*.cpl
+
+# Compiled binaries
+*.exe
+
+# Keep resource.bin out of git (contains shellcode)
+resource.bin
+
+# Visual Studio files
+*.pdb
+*.ilk
+*.idb
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.vcxproj.user
+
+# Temporary files
+*~
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
