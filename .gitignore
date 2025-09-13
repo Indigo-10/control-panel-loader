@@ -6,6 +6,7 @@
 *.res
 *.dll
 *.cpl
+*.dll
 
 # Compiled binaries
 *.exe
